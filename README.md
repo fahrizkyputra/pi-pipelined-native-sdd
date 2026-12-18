@@ -4,6 +4,14 @@ An Agent Skill for executing a multi-task implementation plan without stopping i
 
 ## Install
 
+**Pi — from npm:**
+
+```sh
+pi install npm:@fahrizkyputra/pi-pipelined-native-sdd
+```
+
+If you installed the original unscoped npm package, remove it with `pi remove npm:pi-pipelined-native-sdd` before installing the scoped package to avoid loading the skill twice.
+
 **Pi — from GitHub:**
 
 ```sh
