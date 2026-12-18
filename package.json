@@ -1,0 +1,21 @@
+{
+  "name": "pi-pipelined-native-sdd",
+  "version": "0.1.0",
+  "description": "Pipeline implementation and read-only review across independent tasks in Pi.",
+  "keywords": [
+    "pi-package",
+    "pi-skill"
+  ],
+  "files": [
+    "skills",
+    "README.md"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
