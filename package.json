@@ -1,6 +1,11 @@
 {
   "name": "pi-pipelined-native-sdd",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fahrizkyputra/pi-pipelined-native-sdd.git"
+  },
   "description": "Pipeline implementation and read-only review across independent tasks in Pi.",
   "keywords": [
     "pi-package",
